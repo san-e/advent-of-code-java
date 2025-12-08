@@ -1,0 +1,20 @@
+package _2025;
+
+import aoc._2025.day02.Day02;
+import aoc.util.Utils;
+import org.junit.jupiter.api.Test;
+import java.io.IOException;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+class Day02Test {
+
+    @Test
+    void part1Test() throws IOException {
+        assertEquals(1227775554L, Day02.part1(Utils.readInput("/2025/Day02.txt")));
+    }
+
+    @Test
+    void part2Test() throws IOException {
+        assertEquals(4174379265L, Day02.part1(Utils.readInput("/2025/Day02.txt")));
+    }
+}
