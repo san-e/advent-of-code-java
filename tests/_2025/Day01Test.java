@@ -3,7 +3,7 @@ package _2025;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-import aoc._2025.day01.Day01;
+import aoc._2025.Day01;
 import aoc.util.Utils;
 
 import java.io.IOException;

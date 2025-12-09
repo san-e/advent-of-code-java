@@ -1,6 +1,6 @@
 package _2025;
 
-import aoc._2025.day02.Day02;
+import aoc._2025.Day02;
 import aoc.util.Utils;
 import org.junit.jupiter.api.Test;
 import java.io.IOException;
