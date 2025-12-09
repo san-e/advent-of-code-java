@@ -5,7 +5,7 @@ import java.io.IOException;
 
 public class Day01 {
 
-    public static int part1(String[] input, boolean part2) {
+    public static int solve(String[] input, boolean part2) {
         int position = 50;
         int zeroes = 0;
 
@@ -41,8 +41,8 @@ public class Day01 {
 
 
     public static void main(String[] args) throws IOException {
-        Utils.printResult(  part1(Utils.readInput("/2025/Day01.txt"), false),
-                            part1(Utils.readInput("/2025/Day01.txt"), true));
+        Utils.printResult(  solve(Utils.readInput("/2025/Day01.txt"), false),
+                            solve(Utils.readInput("/2025/Day01.txt"), true));
     }
 
 }
