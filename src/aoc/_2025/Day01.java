@@ -41,8 +41,8 @@ public class Day01 {
 
 
     public static void main(String[] args) throws IOException {
-        Utils.printResult(  solve(Utils.readInput("/2025/Day01.txt"), false),
-                            solve(Utils.readInput("/2025/Day01.txt"), true));
+        Utils.printResult(  (Object)solve(Utils.readInput("/2025/Day01.txt"), false),
+                (Object)solve(Utils.readInput("/2025/Day01.txt"), true));
     }
 
 }
