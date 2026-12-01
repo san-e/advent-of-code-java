@@ -12,11 +12,11 @@ class Day01Test {
 
     @Test
     void part1Test() throws IOException {
-        assertEquals(186276, Day01.solve(Utils.readInput("/2026/Day01.txt")));
+        assertEquals(186276, Day01.solve(Utils.readInput("/2026/Day01.txt"), false));
     }
 
-//    @Test
-//    void part2Test() throws IOException {
-//        assertEquals(6, Day01.solve(Utils.readInput("/2025/Day01.txt"), true));
-//    }
+    @Test
+    void part2Test() throws IOException {
+        assertEquals(193050, Day01.solve(Utils.readInput("/2026/Day01.txt"), true));
+    }
 }
