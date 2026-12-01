@@ -13,7 +13,7 @@ public class Day01 {
         var l = Arrays.stream(input)
                 .distinct()
                 .sorted(Comparator.comparingInt(x -> (part2 ? 1 : -1) * Collections.frequency(Arrays.asList(input), x)))
-                .map(x -> (Integer) Integer.parseInt(x))
+                .map(Integer::parseInt)
                 .toList();
 
         return l.get(0) * l.get(1) * l.get(2);
@@ -21,8 +21,8 @@ public class Day01 {
 
     public static void main(String[] args) throws IOException {
         Utils.printResult(
-                (Object)solve(Utils.readInput("/2026/Day01.txt"), false),
-                (Object)solve(Utils.readInput("/2026/Day01.txt"), true)
+                solve(Utils.readInput("/2026/Day01.txt"), false),
+                solve(Utils.readInput("/2026/Day01.txt"), true)
         );
     }
 }
