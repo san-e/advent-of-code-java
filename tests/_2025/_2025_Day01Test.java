@@ -8,7 +8,7 @@ import aoc.util.Utils;
 
 import java.io.IOException;
 
-class Day01Test {
+class _2025_Day01Test {
 
     @Test
     void part1Test() throws IOException {

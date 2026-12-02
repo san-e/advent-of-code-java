@@ -8,7 +8,7 @@ import java.io.IOException;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-class Day04Test {
+class _2025_Day04Test {
 
     @Test
     void part1Test() throws IOException {

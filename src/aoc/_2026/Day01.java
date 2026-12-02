@@ -10,9 +10,10 @@ import java.util.Comparator;
 public class Day01 {
 
     public static int solve(String[] input, boolean part2) {
+        var inList = Arrays.asList(input);
         var l = Arrays.stream(input)
                 .distinct()
-                .sorted(Comparator.comparingInt(x -> (part2 ? 1 : -1) * Collections.frequency(Arrays.asList(input), x)))
+                .sorted(Comparator.comparingInt(x -> (part2 ? 1 : -1) * Collections.frequency(inList, x)))
                 .map(Integer::parseInt)
                 .toList();
 
